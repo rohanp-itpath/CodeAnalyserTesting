@@ -17,7 +17,7 @@ public class Program
             {
                 // Call factorial logic
                 long factorial = Factorial.Calculate(number);
-                long factorial1 = Factorial.Calculate(number);
+                long factorial2 = Factorial.Calculate(number);
 
                 // Output result
                 Console.WriteLine($"Factorial of {number} is: {factorial}");
